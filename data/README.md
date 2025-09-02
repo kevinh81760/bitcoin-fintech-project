@@ -17,10 +17,9 @@ The raw dataset itself is **not included in the repository** to keep the repo li
 To make things easier, the dataset has already been downloaded from Kaggle and uploaded to a **shareable Google Drive folder**.
 
 1. Go to the shared dataset folder on Google Drive:  
-    [Google Drive Link]()
+    [Google Drive Link](https://drive.google.com/drive/folders/181kFF6i_mIr3C1UzHy8Bz9Hr8HBxSHjj?usp=sharing)
 
-2. Download the zipped dataset from Drive.
+2. Download the dataset (csv file) from Drive.
 
-3. Unzip it into the `data/` directory:
-   ## bash
-   unzip bitcoin-historical-data.zip -d data/
+3. Open the dataset and it into data directory
+
