@@ -5,3 +5,4 @@ Team Members:
 - Leonardo Kildani
 - Justin Nguyen
 - Lazar Cankovic
+- Kevin Ha
