@@ -10,6 +10,11 @@ The raw dataset itself is **not included in the repository** to keep the repo li
 - **Source:** [Kaggle – mczielinski](https://www.kaggle.com/datasets/mczielinski/bitcoin-historical-data)
 - **Description:** Minute-level Bitcoin trading data across multiple exchanges, from January 2012 onwards.
 
+### Modifications to Data
+- Remove "Timestamp" column and add "Year", "Month", "Day", "Time", "TimeOfDay" columns
+- Added "Volume_Category" column, computed by splitting data by bitcoin halving dates and calculating quantiles; "Very Low", "Low", "Normal", "High", "Very High"
+- Added "Candlestick_Type" column
+
 ---
 
 ## How to Download the Data
