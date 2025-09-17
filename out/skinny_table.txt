@@ -1,0 +1,2 @@
+4.58,1,None
+High,Day,Candlestick_Type

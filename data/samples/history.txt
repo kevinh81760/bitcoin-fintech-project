@@ -1,0 +1,49 @@
+  183  cd samples/
+  184  cat sample.csv 
+  185  wc -l
+  186  wc -l sample.csv 
+  187  rm samples.csv
+  188  rm sample.csv 
+  191  mkdir raw
+  192  ls
+  193  mv btcusd_1-min_data_processed.csv raw/
+  194  ls
+  195  cd raw/
+  196  ls
+  197  cd ..
+  198  clear
+  199  ls
+  200  cat raw/btcusd_1-min_data_processed.csv | head -n 1 > samples/sample.csv
+  201  cd samples
+  202  cat sample.csv 
+  203  cd ..
+  204  tail -n +2 raw/btcusd_1-min_data_processed.csv | shuf -n 1000 >> samples/sample.csv 
+  205  cd samples/
+  206  cat sample.csv | head 
+  207  cut -d ',' | sort 
+  208  cut -d ',' | sort | uniq -c
+  209  cut -d ',' -f5 | sort | uniq -c | sort -nr > freq_volume.txt 
+  210  cut -d ',' -f5 sample.csv | sort | uniq -c | sort -nr > freq_volume.txt 
+  211  ls
+  212  cat freq_volume.txt 
+  213  clear
+  214  cut -d ',' -f6 
+  215  cut -d ',' -f6 sample.csv | sort 
+  216  cat sample.csv 
+  217  clear
+  218  cat sample.csv | head
+  219  cut -d 
+  220  cut -d ',' -f6 sample.csv | sort | uniq -c | sort -nr > freq_year.txt
+  221  ls
+  222  cat freq_year.txt 
+  223  cut -d ',' -f1 sample.csv | sort 
+  224  cut -d ',' -f1 sample.csv | sort | uniq -c | sort -nr | head -n 2 >> top_open.txt
+  225  cut -d ',' -f1 sample.csv | sort | uniq -c | sort -nr | head -n 2 > top_open.txt
+  226  ks
+  227  ls
+  228  cat top_open.txt 
+  229  cut -d ',' -f1 sample.csv | sort | uniq -c | sort -nr | head -n 1 > top_open.txt
+  230  cat top_open.txt 
+  231  echo "This is the top Open entity" >> top_open.txt 
+  232  cat top_open.txt 
+  233  history > history.txt
