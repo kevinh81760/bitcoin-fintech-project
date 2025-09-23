@@ -4,5 +4,9 @@ Team Members:
 - Linh Pham
 - Leonardo Kildani
 - Justin Nguyen
+<<<<<<< HEAD
 - Lazar Cankovic
 - Kevin Ha
+=======
+- Lazar Cankovic  
+>>>>>>> 478a5ec (update 1)
