@@ -1,10 +1,10 @@
-12.25,2,None
-34038.89,6,Bearish
-466.81,26,Bullish
-6405.4,24,Bullish
-64562.0,15,Bullish
-64588.0,18,Bearish
-6746.9,15,Bullish
-72197.0,31,Bearish
-8868.48,27,Bearish Harami
-93807.0,5,Bearish
+2308.0,1,None
+4312.03,29,Bearish
+45759.65,17,Bullish Harami
+5.33,18,None
+731.51,1,None
+7317.17,8,Bearish
+7741.0,30,Bullish
+7915.3,9,Bullish
+7930.0,7,None
+872.03,18,Bullish
