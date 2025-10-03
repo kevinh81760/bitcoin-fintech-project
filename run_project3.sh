@@ -17,4 +17,5 @@ rm out/entity_filtered.tsv out/edges_sorted.tsv
 sort out/edges_threshold.tsv | uniq | cut -f1 | uniq -c | sed -E 's/^\s*([0-9]+)\s+/\1\t/' > out/cluster_sizes.tsv
 
 # Top 30 Clusters
+#v2 sed -E 's/[[:space:]]+/\n/g' out/edge_threshold.tsv | sort | uniq -c | sort -nr | head -n 30 > out/top30_clusters.txt
 cut -f2 out/edges_threshold.tsv | sort | uniq -c | sort -nr | head -n 30 > out/top30_clusters.txt
