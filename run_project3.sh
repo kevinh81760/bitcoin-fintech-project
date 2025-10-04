@@ -17,5 +17,4 @@ rm entity_filtered.tsv edges_sorted.tsv
 cut -f1 edge_threshold.tsv | sort | uniq -c | sed -E 's/^[[:space:]]*([0-9]+)[[:space:]]+/\1\t/' > cluster_sizes.tsv
 
 # Compute Top-30 nodes in cluster based off count
-cat edge_threshold.tsv | sort -k1,2n | uniq -c | sed -E 's/^[[:space:]]*([0-9]+)[[:space:]]+([[:alnum:]]+[[:space:]]?[[:alnum:]]*)[[:space:]]+([[:alnum:]]+)/\1\t\2\t\3/g' | sort -k2,2 -k1,1nr | awk -F'\t' 'count[$2]++ < 30' > top30_clusters.tsv
-
+cat edge_threshold.tsv | sort -k1,2n | uniq -c | sed -E 's/^[[:space:]]*([0-9]+)[[:space:]]+([^\t]+)[[:space:]]+([^\t]+)/\2\t\3\t\1/g' | sort -k1,3nr | awk -F'\t' 'count[$1]++ < 30' > top30_clusters.tsv
