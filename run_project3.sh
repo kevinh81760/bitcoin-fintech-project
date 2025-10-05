@@ -18,3 +18,11 @@ cut -f1 out/edges_threshold.tsv | sort | uniq -c | sed -E 's/^[[:space:]]*([0-9]
 
 # Compute Top-30 nodes in cluster based off count
 cat out/edges_threshold.tsv | sort -k1,2n | uniq -c | sed -E 's/^[[:space:]]*([0-9]+)[[:space:]]+([^\t]+)[[:space:]]+([^\t]+)/\2\t\3\t\1/g' | sort -k1,3nr | awk -F'\t' 'count[$1]++ < 30' > out/top30_clusters.tsv
+
+# Sorted by the group key
+sort -t $'\t' -k1,1 out/edges_threshold.tsv > out/left_outcome.tsv
+
+# Computing the count, mean, and median
+datamash -t $'\t' -g 1 count 2 mean 2 median 2 \
+  < out/left_outcome.tsv \
+> out/cluster_outcomes.tsv
