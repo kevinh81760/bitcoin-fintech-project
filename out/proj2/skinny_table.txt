@@ -1,0 +1,10 @@
+103186.0,27,Bullish
+10408.26,23,Bearish
+12.0,9,None
+217.61,10,None
+415.16,14,Bearish
+6386.58,19,Bearish
+69761.0,25,Bearish
+791.77,21,None
+8186.47,17,Bearish
+9305.01,4,Morning Star
