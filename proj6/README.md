@@ -36,19 +36,15 @@ To move the data from a Google Drive to our GCS bucket, the following steps were
 
 1.  **Download from Drive:** The `gdown` utility was used to fetch the file based on its Drive ID:
 
-&nbsp;   ```bash
-
-&nbsp;   python -m gdown --id 1lkW3LwjoHVpXAhxvghu5Qd49xHQQ7znQ
-
-&nbsp;   ```
+```bash
+python -m gdown --id 1lkW3LwjoHVpXAhxvghu5Qd49xHQQ7znQ
+```
 
 2.  **Upload to GCS:** The downloaded CSV was then copied to the designated path within the bucket:
 
-&nbsp;   ```bash
-
-&nbsp;   gsutil cp btcusd_1-min_data.csv gs://proj-6-final/data/btc_data.csv
-
-&nbsp;   ```
+```bash
+gsutil cp btcusd_1-min_data.csv gs://proj-6-final/data/btc_data.csv
+```
 
 
 
@@ -84,11 +80,11 @@ The Dataproc Serverless job was submitted with the following commands in Google 
 
 > gcloud dataproc batches submit pyspark "$CODE_URI" 
 
-&nbsp; --region="$REGION" 
+--region="$REGION" 
 
-&nbsp; --deps-bucket="gs://$BUCKET" 
+--deps-bucket="gs://$BUCKET" 
 
-&nbsp; --properties="
+--properties="
 
 spark.dynamicAllocation.enabled=false,
 
@@ -114,13 +110,13 @@ Upon successful completion of the Dataproc job, the **processed and partitioned 
 
 
 
-&nbsp; * **Example Output File:**
+* **Example Output File:**
 
-&nbsp;   ```
+```
 
-&nbsp;   gs://proj-6-final/output/partition_30_id=1/part-00000-cb3bc412-97d3-4077-a339-ea92d601817f.c000.snappy.parquet
+gs://proj-6-final/output/partition_30_id=1/part-00000-cb3bc412-97d3-4077-a339-ea92d601817f.c000.snappy.parquet
 
-&nbsp;   ```
+```
 
 
 
@@ -144,7 +140,8 @@ The work for visualization and modeling is contained in the following files:
 
 
 
-&nbsp; * **Data Visualization:** `Proj_6_Final_BTC_Data_Viz.ipynb`
+* **Data Visualization:** `Proj_6_Final_BTC_Data_Viz.ipynb`
 
-&nbsp; * **Model Training & Evaluation:** `Proj_6_Final_BTC_Model.ipynb`
+* **Model Training & Evaluation:** `Proj_6_Final_BTC_Model.ipynb`
+
 
